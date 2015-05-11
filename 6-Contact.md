@@ -1,1 +1,1 @@
-Contact
+Hallvard Moian Nydal - hallvardnydal@gmail.com
