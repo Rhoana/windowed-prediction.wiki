@@ -1,4 +1,4 @@
-### Dependencies
+#### Dependencies
 * Numpy
 * Theano
 * Matplotlib (for plotting)
@@ -6,7 +6,7 @@
 * PIL
 * Scipy
 
-### Install
+#### Install
 Install and upgrade all dependencies:
 
 `pip install -U numpy theano matplotlib pyyaml pil scipy `
