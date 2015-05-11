@@ -1,1 +1,2 @@
-Welcome to the windowed-prediction wiki!
+# Membrane and Synapse Detection
+Convolutional network for membrane and synapse detection.
