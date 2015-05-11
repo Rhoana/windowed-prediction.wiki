@@ -1,4 +1,3 @@
-### Config file
 There are two main config files:
 * Global settings are defined in `data/global.yaml` 
 * Custom settings are defined in a separate config-file. 
