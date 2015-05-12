@@ -2,7 +2,7 @@ Plot the first prediction of the latest run by entering the following command:
 
 `python plot.py`
 
-To plot prediction number `n` from the latest run:
+To plot prediction number _n_ from the latest run:
 
 `python plot.py n`
 
