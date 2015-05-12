@@ -6,6 +6,6 @@ To plot prediction number _n_ from the latest run:
 
 `python plot.py n`
 
-To plot prediction number `n` from `runID`:
+To plot prediction number _n_ from _runID_:
 
 `python plot.py runID n`
