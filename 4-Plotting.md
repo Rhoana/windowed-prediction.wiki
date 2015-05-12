@@ -1,11 +1,11 @@
-Plot the first prediction of the latest run by entering the following command:
+1. Plot the first prediction from the latest run by:
 
 `python plot.py`
 
-To plot prediction number _n_ from the latest run:
+2. To plot prediction number _n_ from the latest run:
 
 `python plot.py n`
 
-To plot prediction number _n_ from _runID_:
+3. To plot prediction number _n_ from _runID_:
 
 `python plot.py runID n`
