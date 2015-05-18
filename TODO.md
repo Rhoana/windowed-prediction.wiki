@@ -4,6 +4,6 @@ Done:
 * Gaussian noise term (on the run) - Done
 * Combined membrane/synapse network - Almost done
 
-Left:
+To do:
 * Double network and combinations of this
 * Testing with VI and more
