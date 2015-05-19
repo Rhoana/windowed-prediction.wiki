@@ -6,6 +6,8 @@ Done:
 
 To do:
 * Double network and combinations
+    + First pass might be just trying to predict both labels (membrane & synapse) from the last layer.  In particular, how does this affect membrane accuracy?
+* Two-layer network (predict membranes, then fix them) as in the Hinton paper.
 
 Testing (with VI):
 * Different window sizes 
