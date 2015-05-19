@@ -12,3 +12,4 @@ Testing (with VI):
 * TVR/Overlapping windows
 * Elastic Distortion
 * Combined membrane/synapse network
+* Evaluation plots like Figure 6 of http://arxiv.org/pdf/1303.7186v1.pdf , but with increasing watershed seed radius.
